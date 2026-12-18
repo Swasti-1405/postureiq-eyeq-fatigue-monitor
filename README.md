@@ -50,6 +50,4 @@ to share them.]
 [1-2 honest lines, e.g. sensitivity to lighting and camera angle,
  single-person detection only]
 
-## Author
-Swastika S, B.E. Biomedical Engineering, SSN College of Engineering
-[LinkedIn link]
+
