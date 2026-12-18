@@ -1,0 +1,42 @@
+# Methodology
+
+All metrics are computed per frame from detected landmarks, then smoothed
+and aggregated over the session.
+
+## Posture metrics
+
+**Neck angle**
+Angle between the line from shoulder to ear and the vertical axis.
+A larger angle indicates the head is leaning further forward.
+
+**Shoulder tilt**
+Angle of the line joining the left and right shoulders relative to the
+horizontal axis. A non-zero angle indicates one shoulder is raised or dropped.
+
+**Forward head posture**
+Horizontal offset of the ear from the shoulder, normalized by shoulder width
+so the value does not depend on distance from the camera.
+
+## Eye and fatigue metrics
+
+**Blink detection**
+Uses the Eye Aspect Ratio (EAR) from six eye landmarks p1 to p6:
+
+EAR = (||p2 - p6|| + ||p3 - p5||) / (2 * ||p1 - p4||)
+
+EAR drops sharply when the eye closes. A blink is counted when EAR falls
+below a threshold for a short number of consecutive frames. Blink rate is
+the number of blinks per minute.
+
+**Eye level**
+Vertical position of the eyes in the frame relative to a calibrated
+baseline, used to detect sagging or lowering of the head over time.
+
+## Session report
+At the end of a session, the app summarizes average and worst-case values
+for each metric, the time spent in poor posture, and the blink rate trend,
+and gives corrective suggestions.
+
+## Notes
+- Thresholds were chosen empirically and are subject to clinical validation.
+- This tool is a monitoring aid and not a medical diagnostic device.
