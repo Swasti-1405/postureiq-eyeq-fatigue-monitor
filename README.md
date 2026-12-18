@@ -17,7 +17,7 @@ feedback. Everything runs in the browser; no video is uploaded or stored.
 - Eye-related fatigue indicators: blink rate and eye level
 - Per-session report summarizing posture and fatigue over time
 - Corrective feedback prompts when posture degrades
-- Runs fully client-side [confirm this is true for your app]
+- Runs fully client-side 
 
 ## How it works
 [2-4 lines: which library detects landmarks (e.g. MediaPipe / TensorFlow.js),
@@ -35,16 +35,11 @@ npm install
 npm run dev
 ```
 Open the local URL and allow webcam access.
-[Adjust to your actual setup]
 
 ## Validation
 Output validation against clinical ground truth is being carried out
-in collaboration with a clinical team. [Add results only if you are cleared
-to share them.]
+in collaboration with a clinical team. 
 
-## Roadmap
-- IMU sensor integration for improved posture measurement
-- [Other planned work]
 
 ## Limitations
 [1-2 honest lines, e.g. sensitivity to lighting and camera angle,
