@@ -41,8 +41,5 @@ Output validation against clinical ground truth is being carried out
 in collaboration with a clinical team. 
 
 
-## Limitations
-[1-2 honest lines, e.g. sensitivity to lighting and camera angle,
- single-person detection only]
 
 
