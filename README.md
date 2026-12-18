@@ -8,9 +8,9 @@ A browser-based computer vision application that monitors posture and fatigue
 in real time through a webcam, and gives per-session reports with corrective
 feedback. Everything runs in the browser; no video is uploaded or stored.
 
-**Live demo:** [your Vercel link]
+**Live demo:** (https://posture-app-zeta.vercel.app/)
 
-![Demo screenshot](assets/demo.png)
+
 
 ## Features
 - Real-time tracking of neck angle, shoulder tilt and forward head posture
