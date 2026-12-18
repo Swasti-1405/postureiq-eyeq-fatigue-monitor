@@ -29,7 +29,7 @@ blink rate from eye aspect ratio, and how thresholds were chosen]
 
 ## Run locally
 ```
-git clone https://github.com/[username]/postureiq-eyeq-fatigue-monitor.git
+git clone https://github.com/swas-1405/postureiq-eyeq-fatigue-monitor.git
 cd postureiq-eyeq-fatigue-monitor
 npm install
 npm run dev
